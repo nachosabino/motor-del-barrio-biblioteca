@@ -40,7 +40,7 @@ function totalGeneral(datos) {
 console.log(totalGeneral(registros));
 
 function promedio(datos) {
-    let total = (totalGeneral(registros));
+    let total = (totalGeneral(datos));
     return total / datos.length;
 }
 
@@ -72,9 +72,9 @@ console.log(filtrarPorCategoria(registros, "Prestamo"));
 function totalesPorCategoria(datos){
     const Resultado ={};
     for(let registro of datos){
-        if{(!Resultado[registro.categoria])
-            Resultado[registro.categoria] = 0
-        }
+        if (!Resultado[registro.categoria]) {
+        Resultado[registro.categoria] = 0;
+    }
         Resultado[registro.categoria] += registro.valor;
     }
     return Resultado
